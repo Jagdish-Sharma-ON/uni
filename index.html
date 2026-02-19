@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmos Explorer — Discover the Universe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="starfield"></canvas>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">🚀</div>
+    <span class="nav-logo-text">Cosmos<span>X</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">🏠 Home</a></li>
+    <li><a href="stars.html">⭐ Stars</a></li>
+    <li><a href="planets.html">🪐 Planets</a></li>
+    <li><a href="galaxies.html">🌌 Galaxies</a></li>
+  </ul>
+</nav>
+
+<div class="page-wrapper">
+
+  <!-- HERO -->
+  <section class="hero">
+    <!-- Background orbs -->
+    <div class="hero-orb" style="width:600px;height:600px;background:radial-gradient(circle,rgba(11,61,145,0.35),transparent 70%);top:-100px;left:-150px;"></div>
+    <div class="hero-orb" style="width:400px;height:400px;background:radial-gradient(circle,rgba(0,212,255,0.12),transparent 70%);top:20%;right:-80px;"></div>
+    <div class="hero-orb" style="width:300px;height:300px;background:radial-gradient(circle,rgba(252,61,33,0.1),transparent 70%);bottom:10%;left:10%;"></div>
+
+    <div class="hero-badge">🛰️ NASA-inspired Space Encyclopedia</div>
+
+    <h1 class="hero-title">
+      <div class="line1">Explore the</div>
+      <div class="line2">Universe</div>
+    </h1>
+
+    <p class="hero-subtitle">
+      Journey through the cosmos. Discover the planets of our Solar System, the stars that light the night sky, and the magnificent galaxies beyond.
+    </p>
+
+    <div class="hero-cta-group">
+      <a href="planets.html" class="btn btn-primary">🪐 Explore Planets</a>
+      <a href="stars.html" class="btn btn-outline">⭐ Browse Stars</a>
+    </div>
+  </section>
+
+  <!-- WAVE -->
+  <div class="wave-divider">
+    <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="rgba(11,24,60,0.6)"/>
+    </svg>
+  </div>
+
+  <!-- STATS -->
+  <section class="section" style="background:rgba(11,24,60,0.4); padding-top:0; padding-bottom:0;">
+    <div class="stats-strip">
+      <div class="stat-item">
+        <div class="stat-number">8</div>
+        <div class="stat-label">Planets Catalogued</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">8</div>
+        <div class="stat-label">Stars Profiled</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">8</div>
+        <div class="stat-label">Galaxies Documented</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">13.8B</div>
+        <div class="stat-label">Years of Universe</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">2 trillion</div>
+        <div class="stat-label">Galaxies in Observable Universe</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAVE BOTTOM -->
+  <div class="wave-divider" style="transform:scaleY(-1) scaleX(-1);">
+    <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="rgba(11,24,60,0.4)"/>
+    </svg>
+  </div>
+
+  <!-- FEATURE CARDS -->
+  <section class="section">
+    <div style="text-align:center; margin-bottom:60px;">
+      <span class="section-label">What to explore</span>
+      <h2 class="section-title">Three Doors to the Cosmos</h2>
+      <p class="section-desc" style="margin: 0 auto;">
+        Search, discover, and learn. Each section lets you explore a category with live autocomplete search and detailed data cards.
+      </p>
+    </div>
+
+    <div class="feature-cards" style="border:1px solid var(--panel-border); border-radius:var(--radius-card); overflow:hidden; background:var(--panel); backdrop-filter:blur(12px);">
+
+      <a href="stars.html" class="feature-card">
+        <div class="feature-card-num">01</div>
+        <span class="feature-card-icon">⭐</span>
+        <div class="feature-card-title">Stars</div>
+        <p class="feature-card-desc">From our own Sun to distant supergiants. Explore stellar classifications, temperatures, lifespans, and the spectacular fates of different star types.</p>
+        <span class="feature-card-link">Explore Stars →</span>
+      </a>
+
+      <a href="planets.html" class="feature-card">
+        <div class="feature-card-num">02</div>
+        <span class="feature-card-icon">🪐</span>
+        <div class="feature-card-title">Planets</div>
+        <p class="feature-card-desc">Eight worlds, each utterly unique. Dive into surface conditions, atmospheric compositions, moon counts, and what makes each planet extraordinary.</p>
+        <span class="feature-card-link">Explore Planets →</span>
+      </a>
+
+      <a href="galaxies.html" class="feature-card">
+        <div class="feature-card-num">03</div>
+        <span class="feature-card-icon">🌌</span>
+        <div class="feature-card-title">Galaxies</div>
+        <p class="feature-card-desc">Islands of stars stretching across cosmic scales. From our Milky Way neighbors to the largest known galaxy, explore the architecture of the universe.</p>
+        <span class="feature-card-link">Explore Galaxies →</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" style="background:rgba(5,14,36,0.5); padding: 70px 48px;">
+    <div style="max-width:900px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;">
+      <div>
+        <span class="section-label">How it works</span>
+        <h2 class="section-title">Instant Cosmic Search</h2>
+        <p class="section-desc" style="margin-bottom:24px;">
+          Each category page features a smart search bar with real-time autocomplete. Type a name and instantly surface detailed data — no page reloads.
+        </p>
+        <p class="section-desc">
+          Or scroll through the full catalogue below the search bar to browse everything at once. Click any card for full details.
+        </p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:16px;">
+        <div style="background:var(--panel); border:1px solid var(--panel-border); border-radius:var(--radius-card); padding:20px 24px; display:flex; gap:14px; align-items:center;">
+          <span style="font-size:1.6rem;">🔍</span>
+          <div>
+            <div style="font-family:'Exo 2',sans-serif; font-weight:600; margin-bottom:4px;">Smart Autocomplete</div>
+            <div style="font-size:0.82rem; color:var(--text-muted);">Names and types — keyboard navigable</div>
+          </div>
+        </div>
+        <div style="background:var(--panel); border:1px solid var(--panel-border); border-radius:var(--radius-card); padding:20px 24px; display:flex; gap:14px; align-items:center;">
+          <span style="font-size:1.6rem;">📊</span>
+          <div>
+            <div style="font-family:'Exo 2',sans-serif; font-weight:600; margin-bottom:4px;">Rich Data Cards</div>
+            <div style="font-size:0.82rem; color:var(--text-muted);">8 key statistics per object</div>
+          </div>
+        </div>
+        <div style="background:var(--panel); border:1px solid var(--panel-border); border-radius:var(--radius-card); padding:20px 24px; display:flex; gap:14px; align-items:center;">
+          <span style="font-size:1.6rem;">🗺️</span>
+          <div>
+            <div style="font-family:'Exo 2',sans-serif; font-weight:600; margin-bottom:4px;">Browse All</div>
+            <div style="font-size:0.82rem; color:var(--text-muted);">Full grid of every catalogued object</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAVE -->
+  <div class="wave-divider">
+    <svg viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,30 C360,60 720,0 1080,30 C1260,45 1380,20 1440,30 L1440,60 L0,60 Z" fill="rgba(2,9,23,0.9)"/>
+    </svg>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">Cosmos<span>X</span></div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="stars.html">Stars</a></li>
+      <li><a href="planets.html">Planets</a></li>
+      <li><a href="galaxies.html">Galaxies</a></li>
+    </ul>
+    <div class="footer-copy">An educational space data experience</div>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

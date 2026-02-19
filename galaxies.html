@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galaxies — Cosmos Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="galaxies">
+
+<canvas id="starfield"></canvas>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">🚀</div>
+    <span class="nav-logo-text">Cosmos<span>X</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">🏠 Home</a></li>
+    <li><a href="stars.html">⭐ Stars</a></li>
+    <li><a href="planets.html">🪐 Planets</a></li>
+    <li><a href="galaxies.html">🌌 Galaxies</a></li>
+  </ul>
+</nav>
+
+<div class="page-wrapper">
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <!-- orbs -->
+    <div class="page-hero-orb" style="width:550px;height:550px;top:-150px;left:-120px;background:radial-gradient(circle,rgba(60,0,120,0.25),transparent 70%);"></div>
+    <div class="page-hero-orb" style="width:400px;height:400px;bottom:-100px;right:-80px;background:radial-gradient(circle,rgba(0,212,255,0.1),transparent 70%);"></div>
+
+    <span class="section-label" style="display:block; margin-bottom:14px;">Deep Space</span>
+    <h1 class="page-hero-title">
+      <span style="background:linear-gradient(90deg,#c084fc,var(--accent-blue),var(--accent-teal));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Island Universes</span>
+    </h1>
+    <p class="page-hero-sub">
+      From our own Milky Way to the largest known galaxy — explore the grand structures that define the cosmos.
+    </p>
+
+    <!-- SEARCH -->
+    <div class="search-container">
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input
+          type="text"
+          id="search-input"
+          class="search-input"
+          placeholder="Search galaxies… e.g. Andromeda, Spiral, Elliptical…"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button class="search-clear" id="search-clear" aria-label="Clear search">✕</button>
+      </div>
+      <div class="autocomplete-list" id="autocomplete-list" role="listbox"></div>
+    </div>
+  </div>
+
+  <!-- RESULT CARD -->
+  <div style="padding: 0 48px;">
+    <div class="result-card" id="result-card"></div>
+  </div>
+
+  <!-- WAVE -->
+  <div class="wave-divider" style="margin-top:40px;">
+    <svg viewBox="0 0 1440 50" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,15 C240,50 600,0 900,30 C1100,50 1300,10 1440,25 L1440,50 L0,50 Z" fill="rgba(5,14,36,0.6)"/>
+    </svg>
+  </div>
+
+  <!-- ALL GALAXIES GRID -->
+  <section class="items-section">
+    <span class="section-label">All Galaxies</span>
+    <h2 class="section-title" style="margin-bottom:8px;">Browse the Galaxy Catalogue</h2>
+    <p style="font-size:0.88rem; color:var(--text-muted);">Click any card to load full details above</p>
+    <div class="items-grid" id="items-grid"></div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">Cosmos<span>X</span></div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="stars.html">Stars</a></li>
+      <li><a href="planets.html">Planets</a></li>
+      <li><a href="galaxies.html">Galaxies</a></li>
+    </ul>
+    <div class="footer-copy">An educational space data experience</div>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
